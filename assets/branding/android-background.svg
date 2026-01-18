@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432">
+  <defs/>
+  
+  <rect x="0" y="0" width="432" height="432" fill="#05060A"/>
+  <rect x="0" y="0" width="432" height="432" fill="#0B1020" opacity="0.55"/>
+  <path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 52 52 V 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 112 52 V 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 172 52 V 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 232 52 V 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 292 52 V 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 352 52 V 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 52 52 H 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 52 112 H 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 52 172 H 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 52 232 H 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 52 292 H 380" />
+<path stroke="#00E5FF" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M 52 352 H 380" />
+<path stroke="#05060A" stroke-width="22" stroke-linecap="round" d="M 112 216 H 173" />
+<path stroke="#05060A" stroke-width="22" stroke-linecap="round" d="M 251 216 H 302" />
+<path stroke="#05060A" stroke-width="22" stroke-linecap="round" d="M 216 143 V 207" />
+<path stroke="#05060A" stroke-width="22" stroke-linecap="round" d="M 216 268 V 337" />
+  
+</svg>
