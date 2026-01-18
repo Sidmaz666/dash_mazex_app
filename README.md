@@ -155,10 +155,6 @@ If swipe/tap controls randomly stop working, the app should now auto-recover. If
 - Clear node_modules and reinstall: `rm -rf node_modules && npm install`
 - Clear Expo cache: `npx expo start -c`
 
-## 📝 License
-
-[Add your license here]
-
 ## 👤 Author
 
 **sidmaz666**
