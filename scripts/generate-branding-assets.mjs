@@ -6,6 +6,7 @@ const root = process.cwd();
 const outDir = path.join(root, "assets", "images");
 const brandDir = path.join(root, "assets", "branding");
 
+
 // Brand choices (picked based on your preference for dark + a "Dash"/neon feel)
 const BRAND = {
   name: "Dash MazeX",
